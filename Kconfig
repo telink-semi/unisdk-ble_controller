@@ -10,6 +10,7 @@ config TLK_BLE_CONTROLLER
     select TLK_SYSTEM_TIMER_IRQ_ENABLE
     select TLK_CRYPTO
     select TLK_CRYPTO_SKE
+    select TLK_RANDOM
     help
         Enable Telink BLE Controller support
 
