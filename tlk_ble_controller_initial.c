@@ -25,10 +25,16 @@
 #include "tlk_ble_controller_initial.h"
 #include "tlk_ble_controller_common.h"
 #include "tlk_ble_controller_hci.h"
-#include "stack/ll/tlk_ble_controller_ll_pm.h"
 #include "core/include/tlk_stimer.h"
 #include <string.h>
 #include "hal/include/tlk_ble_controller_hal_log.h"
+
+/* Declared locally instead of including stack/ll/tlk_ble_controller_ll_pm.h:
+ * this file is exported to the SDK package repo, which ships only the public
+ * headers (no stack/ directory). It is only called when PM is enabled. */
+#if TLK_IS_ENABLED(CONFIG_TLK_BLE_BLMS_PM_ENABLE)
+void tlk_ble_ll_initPowerManagement_module(void);
+#endif
 
 TLK_BLE_LOG_MODULE_REGISTER(ble_ctrl_init, CONFIG_BT_TLX_LOG_LEVEL);
 
@@ -88,7 +94,7 @@ int tlk_ble_controller_initial(void)
 
     tlk_ble_ll_initStandby_module();
 
-#if (TLK_BLE_BLMS_PM_ENABLE)
+#if TLK_IS_ENABLED(CONFIG_TLK_BLE_BLMS_PM_ENABLE)
     tlk_ble_ll_initPowerManagement_module();
 #endif
 
