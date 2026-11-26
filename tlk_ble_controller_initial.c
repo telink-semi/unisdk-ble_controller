@@ -25,6 +25,7 @@
 #include "tlk_ble_controller_initial.h"
 #include "tlk_ble_controller_common.h"
 #include "tlk_ble_controller_hci.h"
+#include "stack/ll/tlk_ble_controller_ll_pm.h"
 #include "core/include/tlk_stimer.h"
 #include <string.h>
 #include "hal/include/tlk_ble_controller_hal_log.h"
@@ -86,6 +87,10 @@ int tlk_ble_controller_initial(void)
     tlk_ble_ll_initBasicMCU();
 
     tlk_ble_ll_initStandby_module();
+
+#if (TLK_BLE_BLMS_PM_ENABLE)
+    tlk_ble_ll_initPowerManagement_module();
+#endif
 
 #if TLK_IS_ENABLED(CONFIG_TLK_BLE_CONTROLLER_LEGACY_ADV_ENABLE)
     tlk_ble_ll_initLegacyAdvertising_module();

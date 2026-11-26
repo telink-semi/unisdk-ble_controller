@@ -92,6 +92,16 @@ config TLK_BLE_CONTROLLER_ACL_CENTRAL_ENABLE
     default n
     help
         Enable ACL central (master) role support.
+
+config TLK_BLE_BLMS_PM_ENABLE
+    bool "Enable BLE Controller Power Management (sleep)"
+    default n
+    select TLK_PM
+    select TLK_PM_SUSPEND
+    help
+        Enable low-power sleep in the BLE controller link layer.
+        Maps the controller sleep process (tlk_ble_sleep_process) to the
+        SDK PM driver (tlk_pm_sleep).
 endmenu # Controller Features
 
 # ACL Connection Configuration
