@@ -94,14 +94,16 @@ config TLK_BLE_CONTROLLER_ACL_CENTRAL_ENABLE
         Enable ACL central (master) role support.
 
 config TLK_BLE_BLMS_PM_ENABLE
-    bool "Enable BLE Controller Power Management (sleep)"
+    bool "Enable BLE Controller Power Management (idle time reporting)"
     default n
     select TLK_PM
     select TLK_PM_SUSPEND
     help
-        Enable low-power sleep in the BLE controller link layer.
-        Maps the controller sleep process (tlk_ble_sleep_process) to the
-        SDK PM driver (tlk_pm_sleep).
+        Enable BLE controller idle-time reporting for low-power support.
+        The controller computes how long the link layer can stay idle
+        (tlk_ble_ll_pm_get_idle_time) and reports it; arranging the actual
+        core sleep is left to the upper layer, which must call
+        tlk_ble_ll_pm_resume() after waking up.
 endmenu # Controller Features
 
 # ACL Connection Configuration
