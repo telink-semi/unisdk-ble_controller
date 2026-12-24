@@ -1,0 +1,26 @@
+kind: module
+package:
+  name: ble_controller
+  version: 0.2.1
+  vendor: Telink
+  description: Telink BLE controller
+  sdk: ^0.4.1
+module:
+  module_dir: ble_controller
+integrity:
+  CMakeLists.txt: 49a7cc60da7ae65117153c87816f3387952052d3d3585db4d4dad2c1ed6c9aa9
+  hal/include/tlk_ble_controller_hal_log.h: 074317a1af7d9ec06ceb7c6fe5ae52073c37f2695cff5b941b85fe7376843eea
+  Kconfig: 3a07da196914a2c75c5ec6c4330fe8f5e29526efdafd9fb0ca285f7be339db9c
+  libraries/libtelink-unisdk-blecontroller_B92-zephyr.a: afe07abc5ad26e58fd26cfb7575786918cb8bcc3e4cfafcca02a66a7fed743dd
+  libraries/libtelink-unisdk-blecontroller_B92.a: c3282b17f1b7cc6e1c7d3539e87a6ae30e98f77dd1c850c1dff4ff05fdb3d807
+  libraries/libtelink-unisdk-blecontroller_TL321X-zephyr.a: ac0924a8d40651dc488305d347eaae4b95f8bd515494f91c4885d8972085959b
+  libraries/libtelink-unisdk-blecontroller_TL321X.a: de225b913e313e554f0b221d5ce1cccdc1e2df8351717fd03528da7a6fb55390
+  libraries/libtelink-unisdk-blecontroller_TL721X-zephyr.a: 372bfff1784c074cc1971ac3dc36c8c18214abb736a3ffa01c2b8906025df96c
+  libraries/libtelink-unisdk-blecontroller_TL721X.a: 9b72c3f10928163c81c7bedba985a5dd7699c4989cb69b2b27bae04d804f53cb
+  tlk_ble_controller_common.h: 91adc54e16ea818139974edd72f63d0023c124925e7746aacf069c0d0c85bba9
+  tlk_ble_controller_hci.h: 2d815fcd11b8b6ec67fb6493396a24270d90d9e6ac005ed39cb3ae7b1df47092
+  tlk_ble_controller_initial.c: 948c4ff1c0a5b65d00d1031486fcbed90ef6d3ad87871e3032488f69797ab974
+  tlk_ble_controller_initial.h: 9fcb6f170c72b0b9dec22d05234725b93e8df1ff3dee0aba51635c505def93ac
+  tlk_ble_controller_os.h: 1f5c39060b78dbbb026176d35163ba0893966b6209b31e5c9c9908eb8f6d0244
+  tlk_ble_controller_pm.h: 050fe8362cfc146d022998d51cd8688dcf88cb3f078fdafd18823d589b51ac0b
+  zephyr.cmake: a2f078b670a332cd4f3bbeb38b465e2f31c29e489d7b0d6b7ed45867d389ad2a

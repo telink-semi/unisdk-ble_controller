@@ -1,4 +1,0 @@
-name: ble_controller
-version: 0.2.1
-description: Telink BLE controller
-sdk: "^0.4.1"
